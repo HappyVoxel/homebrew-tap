@@ -1,6 +1,6 @@
 cask "granny" do
-  version "0.2.16"
-  sha256 "0dce27a7a5d6c8dcf2180ddf387cff1ab85872db29d7af2b1ddbd22452ba55df"
+  version "0.2.17"
+  sha256 "dde1266d0a8ce7be9f85c2b41dd544ae17731700959ffed3537fd58c2a22f528"
 
   url "https://github.com/HappyVoxel/granny/releases/download/v#{version}/granny-#{version}.zip"
   name "granny"
